@@ -27,15 +27,19 @@ Pull requests are merged with squash, and the pull request title becomes the com
 <type>(<optional scope>): <description>
 ```
 
-Common types are `feat`, `fix`, `docs`, `test`, `refactor`, `perf`, `build`, `ci` and `chore`. Scopes name the part of the project affected: `compiler`, `runtime`, `api`, `cli`, `devserver`, `docs` or `adr`.
+The allowed types are `feat`, `fix`, `docs`, `test`, `refactor`, `perf`, `style`, `build`, `ci`, `chore` and `revert`. Scopes name the part of the project affected: `compiler`, `runtime`, `api`, `cli`, `devserver`, `docs` or `adr`. The `deps` and `deps-dev` scopes are used by Dependabot. Add `!` before the colon for a breaking change, for example `feat(api)!: rename the signal function`.
+
+A check named `PR title` validates the title of every pull request, and runs again whenever the title is edited.
 
 ### Developer Certificate of Origin
 
-Every commit must include a `Signed-off-by` line. By adding it, you certify that you have the right to submit the contribution under the project's licence, as stated in the [Developer Certificate of Origin](https://developercertificate.org/). Git adds the line for you with:
+Every commit must include a `Signed-off-by` line that matches the commit author. By adding it, you certify that you have the right to submit the contribution under the project's licence, as stated in the [Developer Certificate of Origin](https://developercertificate.org/). Git adds the line for you with:
 
 ```
 git commit -s
 ```
+
+A check named `DCO` verifies every commit of a pull request. Merge commits, such as the ones created by the **Update branch** button, are not checked. Pull requests opened by Dependabot are exempt, because its commits are created and signed by GitHub.
 
 We also recommend signing your commits with a GPG or SSH key so that GitHub shows them as verified.
 
