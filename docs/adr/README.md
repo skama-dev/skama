@@ -42,3 +42,4 @@ Accepted ADRs are not rewritten. To change a decision, write a new ADR and mark 
 | [0019](0019-main-branch-ruleset.md) | Protect main with a repository ruleset | Accepted |
 | [0020](0020-dependabot.md) | Keep dependencies up to date with Dependabot | Accepted |
 | [0021](0021-secret-scanning-and-codeql.md) | Enable secret scanning with push protection and CodeQL default setup | Accepted |
+| [0022](0022-openssf-scorecard.md) | Assess the repository with OpenSSF Scorecard | Accepted |
