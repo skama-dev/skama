@@ -1,6 +1,6 @@
 # Branch and tag protection
 
-The `main` branch and the release tags are protected by repository rulesets, configured in Settings > Rules > Rulesets. Their bypass lists are empty, so the rules also apply to maintainers.
+The `main` branch and the release tags are protected by repository rulesets, configured in Settings > Rules > Rulesets. The `main` ruleset has an empty bypass list, so its rules also apply to maintainers. The `release-tags` ruleset can only be bypassed by the release GitHub App.
 
 ## The main branch
 
@@ -28,8 +28,10 @@ The `release-tags` ruleset applies to every tag matching `v*`.
 | Restrict creations | Enabled |
 | Restrict updates | Enabled |
 | Restrict deletions | Enabled |
+| Block force pushes | Enabled |
+| Bypass list | The `skama-release` GitHub App, always allowed |
 
-Release tags trigger the publication of the packages, and published versions cannot be reused. Nobody can create, move or delete a release tag by hand. The GitHub App used by the release tooling will be the only entry in the bypass list.
+Release tags trigger the publication of the packages, and published versions cannot be reused. Nobody can create, move or delete a release tag by hand. Only the `skama-release` app, used by the release tooling, can create them. See [release-app.md](release-app.md).
 
 ## Verify the configuration
 

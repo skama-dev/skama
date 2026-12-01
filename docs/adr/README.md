@@ -45,3 +45,4 @@ Accepted ADRs are not rewritten. To change a decision, write a new ADR and mark 
 | [0022](0022-openssf-scorecard.md) | Assess the repository with OpenSSF Scorecard | Accepted |
 | [0023](0023-pull-request-checks.md) | Check pull request titles and sign-offs in CI | Accepted |
 | [0024](0024-release-tag-ruleset.md) | Protect release tags with a ruleset | Accepted |
+| [0025](0025-release-github-app.md) | Make releases with an organisation GitHub App | Accepted |
