@@ -41,7 +41,9 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Check that every commit is signed off
-        if: github.event.pull_request.user.login != 'dependabot[bot]'
+        if: >-
+          github.event.pull_request.user.login != 'dependabot[bot]' &&
+          github.event.pull_request.user.login != 'skama-release[bot]'
         env:
           BASE_REF: ${{ github.base_ref }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
