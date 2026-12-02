@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "skama"
-version = "0.0.1"
+version = "0.0.2"
 description = "Write your frontend in Python. Skama compiles it to lightweight JavaScript."
 readme = "README.md"
 requires-python = ">=3.11"
